@@ -198,6 +198,10 @@ Dashboard
        Buzzer state changes
 ```
 
+### Checking data freshness
+
+The [dashboard](app.js) polls for the latest reading every three seconds and refreshes history every 15 seconds. If the live value changes before the chart does, wait for the next history refresh. If either view stays stale, check the corresponding `action=latest` or `action=history` request in the browser’s Network panel.
+
 ## Event Deduplication
 
 One of the important reliability features is server-side event deduplication.
@@ -438,9 +442,9 @@ Potential production-oriented improvements include:
 
 ## Project Context
 
-The dashboard identifies the project as a smoke monitoring system created by **Malatesh B** and **Naveen K** from **8th Alpha** at Disha International School. The interface is intended to provide a simple real-time view of smoke conditions and device status. fileciteturn38file0
+The dashboard identifies the project as a smoke monitoring system created by **Malatesh B** and **Naveen K** from **8th Alpha** at Disha International School. The interface is intended to provide a simple real-time view of smoke conditions and device status.
 
-## Author / Repository
+## Repository
 
 GitHub: [adithybommanahalli-ui/disha_smoke-monitoring](https://github.com/adithybommanahalli-ui/disha_smoke-monitoring)
 
@@ -451,3 +455,7 @@ No license is currently defined in the repository. If this project is intended f
 ---
 
 **Disha Smoke Monitoring System** — an educational IoT project connecting physical smoke detection with a remotely accessible monitoring dashboard.
+
+## Author
+
+Aditya Basavaraj
