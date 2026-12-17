@@ -2,6 +2,12 @@
 
 Real-time IoT smoke detection and monitoring dashboard built for **Disha International School, Shiggaon**. The system combines an ESP8266 + MQ-2 sensor, a Google Apps Script data gateway, Google Sheets event storage, browser notifications, email alerts, and a web dashboard for live monitoring and buzzer control.
 
+## Illustrated walkthrough
+
+[![Follow a sample reading from the sensor to the dashboard](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/disha_smoke-monitoring/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/disha_smoke-monitoring/main/docs/walkthrough.mp4)
+
 ## Overview
 
 The project is designed to monitor smoke continuously and make the sensor state visible remotely through a browser dashboard.
